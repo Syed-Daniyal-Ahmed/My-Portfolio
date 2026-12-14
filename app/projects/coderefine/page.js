@@ -1,5 +1,13 @@
 import Link from "next/link";
 import Navbar from "@/components/navbar";
+import Gallery from "@/components/Gallery";
+
+const coderefine_images = [
+  { src: "/projects/coderefine/Initial.png", alt: "Initial" },
+  { src: "/projects/coderefine/Predicted_1.png", alt: "Predicted_1" },
+  { src: "/projects/coderefine/Predicted_2.png", alt: "Predicted_2" },
+  { src: "/projects/coderefine/Share_Receive.png", alt: "Shared_Receive" },
+];
 
 const features = [
   {
@@ -219,6 +227,13 @@ export default function CodeRefinePage() {
               </span>
             ))}
           </div>
+        </section>
+
+        <section className="mt-20">
+                <h2 className="text-3xl font-bold mb-8">
+                  Project Gallery<span className="text-lime-500">.</span>
+                </h2>
+                <Gallery images={coderefine_images} />
         </section>
 
         {/* Footer */}

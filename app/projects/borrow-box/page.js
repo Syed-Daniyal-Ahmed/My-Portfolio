@@ -1,6 +1,15 @@
-
 import Link from "next/link";
 import Navbar from "@/components/navbar";
+import Gallery from "@/components/Gallery";
+
+const borrowbox_images = [
+  { src: "/projects/borrow-box/Home.png", alt: "Home" },
+  { src: "/projects/borrow-box/LendItem.png", alt: "LendItem" },
+  { src: "/projects/borrow-box/Marketplace.png", alt: "Marketplace" },
+  { src: "/projects/borrow-box/Dashboard.png", alt: "Dashboard" },
+  { src: "/projects/borrow-box/Confirmation.png", alt: "Confirmation page" },
+  { src: "/projects/borrow-box/Delivery.png", alt: "Delivery page" },
+];
 
 const features = [
   {
@@ -220,6 +229,14 @@ export default function BorrowBoxPage() {
               </span>
             ))}
           </div>
+        </section>
+
+        <section className="mt-20">
+                <h2 className="text-3xl font-bold mb-8">
+                  Project Gallery<span className="text-lime-500">.</span>
+                </h2>
+        
+                <Gallery images={borrowbox_images} />
         </section>
 
         {/* Footer */}

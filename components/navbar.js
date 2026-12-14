@@ -18,8 +18,8 @@ export default function Navbar() {
           <Link href="/projects" className="transition hover:text-[#20221e]">
             Projects
           </Link>
-          <Link href="/#about" className="transition hover:text-[#20221e]">
-            About
+          <Link href="/contact" className="transition hover:text-[#20221e]">
+            Contact
           </Link>
         </div>
       </nav>

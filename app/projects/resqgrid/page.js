@@ -1,4 +1,12 @@
 import Navbar from "@/components/navbar";
+import Gallery from "@/components/Gallery";
+
+const resqgridImages = [
+  { src: "/projects/resqgrid/home.png", alt: "Home" },
+  { src: "/projects/resqgrid/SOS_Page.png", alt: "SOS" },
+  { src: "/projects/resqgrid/map.png", alt: "Incident map" },
+  { src: "/projects/resqgrid/responders.png", alt: "Responders" },
+];
 
 const features = [
   {
@@ -171,6 +179,14 @@ export default function ResQGridPage() {
             ))}
           </div>
         </section>
+
+        <section className="mt-20">
+        <h2 className="text-3xl font-bold mb-8">
+          Project Gallery<span className="text-lime-500">.</span>
+        </h2>
+
+        <Gallery images={resqgridImages} />
+      </section>
 
         {/* Project links */}
         <section className="flex flex-col justify-between gap-8 pt-16 md:flex-row md:items-center">

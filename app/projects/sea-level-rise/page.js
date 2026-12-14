@@ -1,6 +1,12 @@
-
 import Link from "next/link";
 import Navbar from "@/components/navbar";
+import Gallery from "@/components/Gallery";
+
+const sealevel_images = [
+  { src: "/projects/sea-level-rise/LockPort.png", alt: "LockPort" },
+  { src: "/projects/sea-level-rise/Retrieved.png", alt: "Retrieved" },
+  { src: "/projects/sea-level-rise/Configs.png", alt: "Configs" },
+];
 
 const features = [
   {
@@ -236,6 +242,14 @@ export default function SeaLevelRisePage() {
               </span>
             ))}
           </div>
+        </section>
+
+        <section className="mt-20">
+                        <h2 className="text-3xl font-bold mb-8">
+                          Project Gallery<span className="text-lime-500">.</span>
+                        </h2>
+                
+          <Gallery images={sealevel_images} />
         </section>
 
         {/* Footer */}
